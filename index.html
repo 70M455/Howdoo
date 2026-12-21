@@ -144,6 +144,7 @@ body::after{
   display:flex;justify-content:space-between;color:var(--mute);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
 .hero-top .r{text-align:right}
 .hero-top b{color:var(--ink);font-weight:500}
+.hero-top .loc{display:inline-block;font-size:clamp(15px,1.7vw,21px);letter-spacing:.14em;color:var(--ink);font-weight:500;margin-bottom:6px}
 
 .hero-inner{position:relative;z-index:3;padding:0 clamp(20px,4vw,56px) clamp(34px,5vw,60px);width:100%}
 .hero h1{
@@ -164,6 +165,9 @@ body::after{
 }
 .hero-row .lede{max-width:34ch;font-size:clamp(1rem,1.4vw,1.18rem);color:rgba(234,243,244,.85)}
 .hero-row .price{font-family:'Outfit';font-weight:700;font-size:clamp(1.6rem,3vw,2.4rem);white-space:nowrap}
+.hero-row .price .was{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-family:'Spline Sans Mono',monospace;font-size:.42em;font-weight:400;letter-spacing:.12em;text-transform:uppercase}
+.hero-row .price .was s{color:rgba(234,243,244,.78);text-decoration-thickness:2px;text-decoration-color:var(--signal)}
+.badge{display:inline-block;background:var(--signal);color:#06121b;font-family:'Spline Sans Mono',monospace;font-weight:700;font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:5px 10px;border-radius:40px;line-height:1}
 .hero-row .price small{display:block;font-family:'Spline Sans Mono',monospace;font-size:.6rem;letter-spacing:.24em;color:var(--mute);text-transform:uppercase;margin-bottom:4px;font-weight:400}
 
 .marq{background:var(--signal);color:#0a0a0a;overflow:hidden;white-space:nowrap;border-block:1px solid #0a0a0a}
@@ -308,21 +312,21 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:30px cla
   </div>
   <div class="scrim"></div>
   <div class="hero-top">
-    <div class="mono">Rome (Italy)<br><b>For sale &middot; tax not paid</b></div>
+    <div class="mono"><span class="loc">Rome (Italy)</span><br><b>For sale &middot; tax not paid</b></div>
     <div class="r mono">Nautitech 40 Open<br><b>Hull #249 &middot; 2024</b></div>
   </div>
   <div class="hero-inner">
     <h1 style="font-size:clamp(2.2rem,7.6vw,7.4rem)"><span>F</span><span>o</span><span>r</span><span>&nbsp;</span><span>s</span><span>a</span><span>l</span><span>e</span></h1>
     <div class="hero-row">
       <p class="lede">A near-new performance cruising catamaran, owner-maintained and specified for self-sufficient bluewater life.</p>
-      <div class="price"><small>Asking price &middot; tax not paid</small>&euro; 485.000 <span style="font-size:.52em;color:var(--mute);font-weight:400">/ $ 545.000</span></div>
+      <div class="price"><div class="was"><span class="badge">Price reduced</span><s>&euro; 510.000</s></div><small>Asking price &middot; tax not paid</small>&euro; 485.000 <span style="font-size:.52em;color:var(--mute);font-weight:400">/ $ 545.000</span></div>
     </div>
   </div>
 </header>
 
 <div class="marq"><div class="track">
-  <span>2024 Nautitech 40 Open</span><span>Owner's Version</span><span>Bluewater equipped</span><span>B&amp;G full suite</span><span>1452W solar</span><span>Lying Rome (Italy)</span><span>Tax not paid</span>
-  <span>2024 Nautitech 40 Open</span><span>Owner's Version</span><span>Bluewater equipped</span><span>B&amp;G full suite</span><span>1452W solar</span><span>Lying Rome (Italy)</span><span>Tax not paid</span>
+  <span>2024 Nautitech 40 Open</span><span>Owner's Version</span><span>Bluewater equipped</span><span>B&amp;G full suite</span><span>1452W solar</span><span>Price reduced &middot; was &euro; 510.000</span><span>Lying Rome (Italy)</span><span>Tax not paid</span>
+  <span>2024 Nautitech 40 Open</span><span>Owner's Version</span><span>Bluewater equipped</span><span>B&amp;G full suite</span><span>1452W solar</span><span>Price reduced &middot; was &euro; 510.000</span><span>Lying Rome (Italy)</span><span>Tax not paid</span>
 </div></div>
 
 <section class="sec statement rv" id="vessel">
@@ -465,7 +469,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:30px cla
   <div class="cta-inner">
     <div class="kicker" style="justify-content:center">Enquire</div>
     <h2>Request the<br><b>full specification</b></h2>
-    <div class="price-tag">&euro; 485.000 / $ 545.000 &middot; tax not paid &middot; Rome (Italy)</div>
+    <div class="price-tag"><span class="badge">Price reduced</span><br><s style="color:rgba(234,243,244,.7);display:inline-block;margin-top:12px">&euro;&nbsp;510.000</s> &rarr; &euro;&nbsp;485.000 / $&nbsp;545.000 &middot; tax not paid &middot; Rome (Italy)</div>
     <form class="form" id="enq-form" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="f7bdeebc-ac20-4d80-8175-e1e9239d92dc">
       <input type="hidden" name="subject" value="2024 Nautitech 40 Open information request">
